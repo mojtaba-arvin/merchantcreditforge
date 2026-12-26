@@ -1,18 +1,34 @@
-# GitHub Repository Bootstrap
+# MerchantCreditForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Merchant-financing decision support for understanding merchant cash flow, working-capital needs, and repayment scenarios from authorized transaction and operational evidence.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+MerchantCreditForge is an exploratory product concept for organizations that support merchant financing, including lenders, payment service providers, lending technology providers, and marketplaces. It is intended to help qualified credit providers understand a merchant's operating cash position and review evidence-linked affordability scenarios.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+**Status:** exploratory and deferred. This documentation does not authorize product implementation, real merchant-data processing, lending, underwriting, or credit decisions. No lender, pilot, merchant cohort, approved credit policy, or legal authorization is established.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+The initial evidence-supported boundary is cash-flow visibility, transaction/settlement reconciliation, working-capital gap analysis, and transparent scenario exploration using merchant-authorized data. Predictive credit scoring, credit-limit recommendations, automated approval or denial, pricing, collections, and revenue-linked repayment decisions remain conditional on partner data, mature repayment outcomes, legal review, lender policy, and independent validation.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and decision boundaries](docs/product/scope.md)
+- [Data readiness and evidence gaps](docs/product/data-readiness.md)
+- [Research and reusable references](docs/product/research-landscape.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Product documentation index](docs/product/README.md)
+- [Project positioning and GitHub metadata](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No API, schema, package, service, runtime, provider, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions, not MerchantCreditForge product functionality.
 
 ## Why this exists
 
@@ -47,18 +63,16 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+The documented concept is a lender-facing decision-support capability for merchant cash-flow visibility and working-capital analysis. It is not a lender, payment processor, collections platform, credit bureau, fraud engine, or autonomous credit-decision system.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+- Bring together merchant-authorized transaction, settlement, invoice, account, inventory-cycle, and obligation evidence where lawful and available.
+- Distinguish gross sales, net settlement, bank cash received, refunds, fees, taxes, cost of goods, supplier obligations, existing debt, and cash available for repayment.
+- Explain short-term cash gaps and compare illustrative affordability and repayment scenarios with explicit assumptions and uncertainty.
+- Make evidence and calculations reviewable by the credit provider's authorized staff.
+- Keep eligibility rules, underwriting policy, approval, decline, pricing, exceptions, disclosures, and adverse-action responsibilities with the qualified lender.
 
-- Each destination repository remains independent and does not need this repository or the Gateway at runtime.
-- Shared updates are limited to explicitly `bootstrap-managed` paths.
-- Project-owned and owner-managed files/settings are preserved.
-- Shared changes are pinned, reviewed in a destination pull request, and validated by that destination's own CI.
-- Agent recovery requires no external database, hosted state server, fleet dashboard, or external queue. GitHub Issues and Actions provide the repository-local state and serialized writer path.
-- A configured Gateway may optionally handle privileged cross-repository operations; it is not the writer or storage layer for the Pending Work snapshot.
+Data-dependent underwriting is not ready. Public SME surveys and consumer-credit benchmarks do not provide merchant-level repayment ground truth. Automated scores or credit-limit recommendations must remain disabled until authorized representative merchant data, mature lender outcomes, an approved policy, jurisdiction-specific legal review, and independent validation are available.
 
-See [the accepted template maintenance architecture](docs/architecture/template-maintenance.md), [existing-repository adoption architecture](docs/architecture/bootstrap-adoption-architecture.md), [adoption program #149](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/149), and [template maintenance issue #19](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/19).
 
 ## Create a new repository
 
